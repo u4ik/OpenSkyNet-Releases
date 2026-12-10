@@ -1,5 +1,14 @@
 [
   {
+    "version": "v0.3.80",
+    "date": "2026-12-10",
+    "changes": [
+      "Added Get Daily Surveys, to reveal log of survey types, allowing for more daily survey accuracy.",
+      "Prioritize the Call Report text so Call End triggers correcly in call tracker.",
+      "Changed position of Motorola.com in survey option, as it is chosen most often."
+    ]
+  },
+  {
     "version": "v0.3.71",
     "date": "2026-11-06",
     "changes": [
